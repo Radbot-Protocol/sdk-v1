@@ -9,7 +9,7 @@ import {
   HistoryManager__factory,
   ShareManager__factory,
   TreasuryVault__factory,
-} from "../typechain/ethers-contracts/index";
+} from "../typechain/index";
 import type {
   RadbotConfig,
   UserAccount,

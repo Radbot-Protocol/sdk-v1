@@ -8,7 +8,7 @@ import type {
   HistoryManager,
   ShareManager,
   TreasuryVault,
-} from "../typechain/ethers-contracts/index";
+} from "../typechain/index";
 
 export interface RadbotConfig {
   protocolAddress: string;
